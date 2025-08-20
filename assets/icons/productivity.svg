@@ -1,0 +1,20 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="productivityGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#10b981;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Chart Bars -->
+  <rect x="3" y="16" width="4" height="5" rx="1" fill="url(#productivityGradient)" opacity="0.6"/>
+  <rect x="10" y="12" width="4" height="9" rx="1" fill="url(#productivityGradient)" opacity="0.8"/>
+  <rect x="17" y="8" width="4" height="13" rx="1" fill="url(#productivityGradient)"/>
+  
+  <!-- Trend Arrow -->
+  <path d="M15 6L19 2L23 6" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M19 2V10" stroke="#10b981" stroke-width="2" stroke-linecap="round" fill="none"/>
+  
+  <!-- Base Line -->
+  <path d="M2 22H22" stroke="url(#productivityGradient)" stroke-width="1" opacity="0.3"/>
+</svg>

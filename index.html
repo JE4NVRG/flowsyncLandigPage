@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Automatize fluxos de trabalho e aumente a produtividade em até 300% com FlowSync Pro. Plataforma SaaS com IA, 500+ integrações e analytics avançado.">
+    <meta name="keywords" content="automação, fluxos de trabalho, produtividade, SaaS, gestão de equipes, IA, integrações, analytics">
+    <meta name="author" content="JE4NVRG">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#6366f1">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://flowsyncpro.com/">
+    <meta property="og:title" content="FlowSync Pro - Automatize Fluxos de Trabalho com IA">
+    <meta property="og:description" content="Aumente a produtividade em até 300% com automação inteligente. 500+ integrações, analytics avançado e segurança enterprise.">
+    <meta property="og:image" content="./assets/images/og-image.svg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="FlowSync Pro">
+    <meta property="og:locale" content="pt_BR">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://flowsyncpro.com/">
+    <meta name="twitter:title" content="FlowSync Pro - Automatize Fluxos de Trabalho com IA">
+    <meta name="twitter:description" content="Aumente a produtividade em até 300% com automação inteligente. 500+ integrações, analytics avançado e segurança enterprise.">
+    <meta name="twitter:image" content="./assets/images/og-image.svg">
+    <meta name="twitter:creator" content="@JE4NVRG">
+    
+    <title>FlowSync Pro - Automatize Fluxos de Trabalho com IA | Aumente Produtividade 300%</title>
+    
+    <!-- Preconnect para otimização -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Google Fonts -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"></noscript>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg">
+    <link rel="alternate icon" href="./assets/icons/favicon.ico">
+    <link rel="apple-touch-icon" href="./assets/icons/favicon.svg">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="./theme.css">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" role="banner">
+        <nav class="nav container" role="navigation" aria-label="Navegação principal">
+            <div class="nav__brand">
+                <img src="./assets/icons/logo.svg" alt="FlowSync Pro" class="nav__logo">
+                <span class="nav__title">FlowSync Pro</span>
+            </div>
+            
+            <ul class="nav__menu" role="menubar">
+                <li role="none"><a href="#beneficios" class="nav__link" role="menuitem">Benefícios</a></li>
+                <li role="none"><a href="#planos" class="nav__link" role="menuitem">Planos</a></li>
+                <li role="none"><a href="#depoimentos" class="nav__link" role="menuitem">Depoimentos</a></li>
+                <li role="none"><a href="#faq" class="nav__link" role="menuitem">FAQ</a></li>
+            </ul>
+            
+            <div class="nav__actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Alternar tema escuro/claro" title="Alternar entre modo claro e escuro">
+                    <svg class="theme-toggle__icon theme-toggle__icon--sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="theme-toggle__icon theme-toggle__icon--moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <a href="#planos" class="btn btn--primary">Começar Grátis</a>
+                <button class="nav__toggle" aria-label="Abrir menu de navegação" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main role="main">
+        <!-- Hero Section -->
+        <section class="hero" id="inicio" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="hero__content">
+                    <h1 id="hero-title" class="hero__title">
+                        Automatize seus 
+                        <span class="hero__highlight" id="typewriter">fluxos de trabalho</span>
+                    </h1>
+                    <p class="hero__subtitle">
+                        Aumente a produtividade da sua equipe em até 300% com nossa plataforma de automação inteligente. 
+                        Conecte ferramentas, automatize processos e foque no que realmente importa.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="#planos" class="btn btn--primary btn--large">Começar Grátis</a>
+                        <button class="btn btn--secondary btn--large" id="demo-btn">
+                            <span class="btn__icon">▶</span>
+                            Ver Demo
+                        </button>
+                    </div>
+                    <div class="hero__stats">
+                        <div class="stat">
+                            <span class="stat__number">10k+</span>
+                            <span class="stat__label">Empresas</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat__number">50M+</span>
+                            <span class="stat__label">Tarefas Automatizadas</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat__number">99.9%</span>
+                            <span class="stat__label">Uptime</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero__visual">
+                    <div class="hero__image">
+                        <img src="./assets/images/hero-dashboard.svg" alt="Dashboard do FlowSync Pro mostrando automações ativas" class="hero__img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Social Proof Section -->
+        <section class="social-proof" aria-labelledby="social-proof-title">
+            <div class="container">
+                <h2 id="social-proof-title" class="social-proof__title">Empresas que confiam no FlowSync Pro</h2>
+                <div class="social-proof__logos">
+                    <img src="./assets/images/company-1.svg" alt="TechCorp" class="social-proof__logo" loading="lazy">
+                    <img src="./assets/images/company-2.svg" alt="InnovateLab" class="social-proof__logo" loading="lazy">
+                    <img src="./assets/images/company-3.svg" alt="DataFlow" class="social-proof__logo" loading="lazy">
+                    <img src="./assets/images/company-4.svg" alt="GrowthCo" class="social-proof__logo" loading="lazy">
+                    <img src="./assets/images/company-1.svg" alt="TechCorp" class="social-proof__logo" loading="lazy">
+                    <img src="./assets/images/company-2.svg" alt="InnovateLab" class="social-proof__logo" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section class="benefits" id="beneficios" aria-labelledby="benefits-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="benefits-title" class="section-title">Por que escolher o FlowSync Pro?</h2>
+                    <p class="section-subtitle">Descubra como nossa plataforma pode transformar a produtividade da sua equipe</p>
+                </div>
+                
+                <div class="benefits__grid">
+                    <article class="benefit-card">
+                        <div class="benefit-card__icon">
+                            <img src="./assets/icons/automation.svg" alt="" aria-hidden="true" loading="lazy">
+                        </div>
+                        <h3 class="benefit-card__title">Automação Inteligente</h3>
+                        <p class="benefit-card__description">
+                            Automatize tarefas repetitivas com IA avançada. Nossos algoritmos aprendem com seus padrões de trabalho.
+                        </p>
+                    </article>
+                    
+                    <article class="benefit-card">
+                        <div class="benefit-card__icon">
+                            <img src="./assets/icons/integration.svg" alt="" aria-hidden="true" loading="lazy">
+                        </div>
+                        <h3 class="benefit-card__title">Integração Universal</h3>
+                        <p class="benefit-card__description">
+                            Conecte mais de 500 ferramentas populares. Slack, Trello, Gmail, Salesforce e muito mais.
+                        </p>
+                    </article>
+                    
+                    <article class="benefit-card">
+                        <div class="benefit-card__icon">
+                            <img src="./assets/icons/analytics.svg" alt="" aria-hidden="true" loading="lazy">
+                        </div>
+                        <h3 class="benefit-card__title">Analytics Avançado</h3>
+                        <p class="benefit-card__description">
+                            Dashboards em tempo real com insights acionáveis para otimizar seus processos continuamente.
+                        </p>
+                    </article>
+                    
+                    <article class="benefit-card">
+                        <div class="benefit-card__icon">
+                            <img src="./assets/icons/security.svg" alt="" aria-hidden="true" loading="lazy">
+                        </div>
+                        <h3 class="benefit-card__title">Segurança Enterprise</h3>
+                        <p class="benefit-card__description">
+                            Criptografia de ponta a ponta, compliance SOC 2 e GDPR. Seus dados sempre protegidos.
+                        </p>
+                    </article>
+                    
+                    <article class="benefit-card">
+                        <div class="benefit-card__icon">
+                            <img src="./assets/icons/collaboration.svg" alt="" aria-hidden="true" loading="lazy">
+                        </div>
+                        <h3 class="benefit-card__title">Colaboração em Tempo Real</h3>
+                        <p class="benefit-card__description">
+                            Trabalhe em equipe com sincronização instantânea. Comentários, aprovações e notificações inteligentes.
+                        </p>
+                    </article>
+                    
+                    <article class="benefit-card">
+                        <div class="benefit-card__icon">
+                            <img src="./assets/icons/support.svg" alt="" aria-hidden="true" loading="lazy">
+                        </div>
+                        <h3 class="benefit-card__title">Suporte 24/7</h3>
+                        <p class="benefit-card__description">
+                            Equipe especializada disponível sempre. Chat ao vivo, base de conhecimento e onboarding personalizado.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section class="pricing" id="planos" aria-labelledby="pricing-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="pricing-title" class="section-title">Planos que se adaptam ao seu negócio</h2>
+                    <p class="section-subtitle">Comece grátis e escale conforme sua equipe cresce</p>
+                </div>
+                
+                <div class="pricing__toggle">
+                    <span class="pricing__label">Mensal</span>
+                    <button class="pricing__switch" role="switch" aria-checked="false" aria-label="Alternar entre planos mensais e anuais">
+                        <span class="pricing__switch-slider"></span>
+                    </button>
+                    <span class="pricing__label">Anual <span class="pricing__discount">-20%</span></span>
+                </div>
+                
+                <div class="pricing__grid">
+                    <article class="pricing-card">
+                        <div class="pricing-card__header">
+                            <h3 class="pricing-card__title">Básico</h3>
+                            <p class="pricing-card__subtitle">Para pequenas equipes</p>
+                            <div class="pricing-card__price">
+                                <span class="pricing-card__currency">R$</span>
+                                <span class="pricing-card__amount" data-monthly="29" data-yearly="23">29</span>
+                                <span class="pricing-card__period">/mês</span>
+                            </div>
+                        </div>
+                        
+                        <ul class="pricing-card__features">
+                            <li class="pricing-card__feature">
+                                <span class="pricing-card__check">✓</span>
+                                Até 5 usuários
+                            </li>
+                            <li class="pricing-card__feature">
+                                <span class="pricing-card__check">✓</span>
+                                100 automações/mês
+                            </li>
+                            <li class="pricing-card__feature">
+                                <span class="pricing-card__check">✓</span>
+                                Integrações básicas
+                            </li>
+                            <li class="pricing-card__feature">
+                                <span class="pricing-card__check">✓</span>
+                                Suporte por email
+                            </li>
+                            <li class="pricing-card__feature pricing-card__feature--disabled">
+                                <span class="pricing-card__cross">✗</span>
+                                Analytics avançado
+                            </li>
+                        </ul>
+                        
+                        <a href="#" class="btn btn--outline btn--full">Começar Grátis</a>
+                    </article>
+                    
+                    <article class="pricing-card pricing-card--featured">
+                        <div class="pricing-card__badge">Mais Popular</div>
+                        <div class="pricing-card__header">
+                            <h3 class="pricing-card__title">Pro</h3>
+                            <p class="pricing-card__subtitle">Para equipes em crescimento</p>
+                            <div class="pricing-card__price">
+                                <span class="pricing-card__currency">R$</span>
+                                <span class="pricing-card__amount" data-monthly="79" data-yearly="63">79</span>
+                                <span class="pricing-card__period">/mês</span>
+                            </div>
+                        </div>
+                        
+                        <ul class="pricing-card__features">
+                            <li class="pricing-card__feature">
+                                <span class="pricing-card__check">✓</span>
+                                Até 25 usuários
+                            </li>
+                            <li class="pricing-card__feature">
+                                <span class="pricing-card__check">✓</span>
+                                Automações ilimitadas
+                            </li>
+                            <li class="pricing-card__feature">
+                                <span class="pricing-card__check">✓</span>
+                                Todas as integrações
+                            </li>
+                            <li class="pricing-card__feature">
+                                <span class="pricing-card__check">✓</span>
+                                Suporte prioritário
+                            </li>
+                            <li class="pricing-card__feature">
+                                <span class="pricing-card__check">✓</span>
+                                Analytics avançado
+                            </li>
+                        </ul>
+                        
+                        <a href="#" class="btn btn--primary btn--full">Começar Teste Grátis</a>
+                    </article>
+                    
+                    <article class="pricing-card">
+                        <div class="pricing-card__header">
+                            <h3 class="pricing-card__title">Premium</h3>
+                            <p class="pricing-card__subtitle">Para grandes empresas</p>
+                            <div class="pricing-card__price">
+                                <span class="pricing-card__currency">R$</span>
+                                <span class="pricing-card__amount" data-monthly="149" data-yearly="119">149</span>
+                                <span class="pricing-card__period">/mês</span>
+                            </div>
+                        </div>
+                        
+                        <ul class="pricing-card__features">
+                            <li class="pricing-card__feature">
+                                <span class="pricing-card__check">✓</span>
+                                Usuários ilimitados
+                            </li>
+                            <li class="pricing-card__feature">
+                                <span class="pricing-card__check">✓</span>
+                                Automações ilimitadas
+                            </li>
+                            <li class="pricing-card__feature">
+                                <span class="pricing-card__check">✓</span>
+                                Integrações customizadas
+                            </li>
+                            <li class="pricing-card__feature">
+                                <span class="pricing-card__check">✓</span>
+                                Suporte dedicado 24/7
+                            </li>
+                            <li class="pricing-card__feature">
+                                <span class="pricing-card__check">✓</span>
+                                White-label disponível
+                            </li>
+                        </ul>
+                        
+                        <a href="#" class="btn btn--outline btn--full">Falar com Vendas</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials" id="depoimentos" aria-labelledby="testimonials-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="testimonials-title" class="section-title">O que nossos clientes dizem</h2>
+                    <p class="section-subtitle">Histórias reais de transformação e sucesso</p>
+                </div>
+                
+                <div class="testimonials__carousel">
+                    <div class="testimonials__track" id="testimonials-track">
+                        <article class="testimonial-card">
+                            <div class="testimonial-card__content">
+                                <div class="testimonial-card__rating">
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                </div>
+                                <blockquote class="testimonial-card__quote">
+                                    "O FlowSync Pro revolucionou nossa operação. Reduzimos o tempo gasto em tarefas manuais em 80% e nossa equipe agora foca em atividades estratégicas."
+                                </blockquote>
+                            </div>
+                            <div class="testimonial-card__author">
+                                <img src="./assets/images/avatar-1.svg" alt="" class="testimonial-card__avatar" loading="lazy">
+                                <div class="testimonial-card__info">
+                                    <cite class="testimonial-card__name">Maria Silva</cite>
+                                    <span class="testimonial-card__role">CEO, TechStart</span>
+                                </div>
+                            </div>
+                        </article>
+                        
+                        <article class="testimonial-card">
+                            <div class="testimonial-card__content">
+                                <div class="testimonial-card__rating">
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                </div>
+                                <blockquote class="testimonial-card__quote">
+                                    "Implementamos o FlowSync em 3 departamentos e os resultados foram imediatos. A produtividade aumentou 250% no primeiro mês."
+                                </blockquote>
+                            </div>
+                            <div class="testimonial-card__author">
+                                <img src="./assets/images/avatar-2.svg" alt="" class="testimonial-card__avatar" loading="lazy">
+                                <div class="testimonial-card__info">
+                                    <cite class="testimonial-card__name">João Santos</cite>
+                                    <span class="testimonial-card__role">CTO, InnovaCorp</span>
+                                </div>
+                            </div>
+                        </article>
+                        
+                        <article class="testimonial-card">
+                            <div class="testimonial-card__content">
+                                <div class="testimonial-card__rating">
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                    <span class="star">★</span>
+                                </div>
+                                <blockquote class="testimonial-card__quote">
+                                    "A interface é intuitiva e o suporte é excepcional. Conseguimos automatizar processos complexos sem precisar de uma equipe técnica."
+                                </blockquote>
+                            </div>
+                            <div class="testimonial-card__author">
+                                <img src="./assets/images/avatar-3.svg" alt="" class="testimonial-card__avatar" loading="lazy">
+                                <div class="testimonial-card__info">
+                                    <cite class="testimonial-card__name">Ana Costa</cite>
+                                    <span class="testimonial-card__role">Diretora de Operações, ScaleUp</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <div class="testimonials__controls">
+                        <button class="testimonials__btn testimonials__btn--prev" aria-label="Depoimento anterior">
+                            <span>‹</span>
+                        </button>
+                        <div class="testimonials__dots" role="tablist" aria-label="Navegação de depoimentos"></div>
+                        <button class="testimonials__btn testimonials__btn--next" aria-label="Próximo depoimento">
+                            <span>›</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq" id="faq" aria-labelledby="faq-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="faq-title" class="section-title">Perguntas Frequentes</h2>
+                    <p class="section-subtitle">Tire suas dúvidas sobre o FlowSync Pro</p>
+                </div>
+                
+                <div class="faq__list">
+                    <article class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false" aria-controls="faq-1">
+                            <span>Como funciona o período de teste gratuito?</span>
+                            <span class="faq-item__icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-item__answer" id="faq-1">
+                            <p>Oferecemos 14 dias de teste gratuito com acesso completo a todas as funcionalidades do plano Pro. Não é necessário cartão de crédito para começar. Você pode cancelar a qualquer momento durante o período de teste.</p>
+                        </div>
+                    </article>
+                    
+                    <article class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false" aria-controls="faq-2">
+                            <span>Posso integrar com as ferramentas que já uso?</span>
+                            <span class="faq-item__icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-item__answer" id="faq-2">
+                            <p>Sim! Temos mais de 500 integrações disponíveis, incluindo Slack, Trello, Gmail, Salesforce, HubSpot, Zapier e muito mais. Nossa API também permite integrações customizadas para ferramentas específicas da sua empresa.</p>
+                        </div>
+                    </article>
+                    
+                    <article class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false" aria-controls="faq-3">
+                            <span>É seguro armazenar nossos dados na plataforma?</span>
+                            <span class="faq-item__icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-item__answer" id="faq-3">
+                            <p>Absolutamente. Utilizamos criptografia de ponta a ponta, somos certificados SOC 2 Type II e estamos em conformidade com GDPR e LGPD. Seus dados são armazenados em servidores seguros com backup automático e monitoramento 24/7.</p>
+                        </div>
+                    </article>
+                    
+                    <article class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false" aria-controls="faq-4">
+                            <span>Preciso de conhecimento técnico para usar?</span>
+                            <span class="faq-item__icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-item__answer" id="faq-4">
+                            <p>Não! O FlowSync Pro foi desenvolvido para ser usado por qualquer pessoa, independente do conhecimento técnico. Nossa interface drag-and-drop é intuitiva e oferecemos templates prontos para os casos de uso mais comuns.</p>
+                        </div>
+                    </article>
+                    
+                    <article class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false" aria-controls="faq-5">
+                            <span>Como funciona o suporte ao cliente?</span>
+                            <span class="faq-item__icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-item__answer" id="faq-5">
+                            <p>Oferecemos suporte por chat ao vivo, email e telefone. Clientes do plano Pro têm suporte prioritário, enquanto clientes Premium contam com um gerente de sucesso dedicado. Também temos uma base de conhecimento completa e webinars semanais.</p>
+                        </div>
+                    </article>
+                    
+                    <article class="faq-item">
+                        <button class="faq-item__question" aria-expanded="false" aria-controls="faq-6">
+                            <span>Posso cancelar minha assinatura a qualquer momento?</span>
+                            <span class="faq-item__icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-item__answer" id="faq-6">
+                            <p>Sim, você pode cancelar sua assinatura a qualquer momento sem taxas de cancelamento. Seus dados permanecerão disponíveis por 30 dias após o cancelamento, permitindo que você exporte tudo se necessário.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Video Modal -->
+    <div class="video-modal" id="video-modal" role="dialog" aria-labelledby="video-modal-title" aria-hidden="true">
+        <div class="video-modal__overlay" aria-hidden="true"></div>
+        <div class="video-modal__content">
+            <div class="video-modal__header">
+                <h2 id="video-modal-title" class="video-modal__title">Demonstração do FlowSync Pro</h2>
+                <button class="video-modal__close" aria-label="Fechar modal" title="Fechar modal">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            <div class="video-modal__body">
+                <div class="video-modal__video-container">
+                    <!-- Placeholder para vídeo de demonstração -->
+                    <div class="video-placeholder">
+                        <div class="video-placeholder__icon">
+                            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="5,3 19,12 5,21"></polygon>
+                            </svg>
+                        </div>
+                        <h3 class="video-placeholder__title">Vídeo de Demonstração</h3>
+                        <p class="video-placeholder__description">
+                            Veja como o FlowSync Pro pode transformar seus processos de trabalho em apenas 3 minutos.
+                        </p>
+                        <button class="btn btn--primary video-placeholder__play">
+                            <span class="btn__icon">▶</span>
+                            Reproduzir Vídeo
+                        </button>
+                    </div>
+                    <!-- Aqui seria inserido o vídeo real -->
+                    <!-- <iframe src="video-url" frameborder="0" allowfullscreen></iframe> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <div class="footer__logo">
+                        <img src="./assets/icons/logo.svg" alt="FlowSync Pro" class="footer__logo-img">
+                        <span class="footer__logo-text">FlowSync Pro</span>
+                    </div>
+                    <p class="footer__description">
+                        Automatize seus fluxos de trabalho e transforme a produtividade da sua equipe com nossa plataforma SaaS inovadora.
+                    </p>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link" aria-label="Twitter">
+                            <img src="./assets/icons/twitter.svg" alt="Twitter">
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="LinkedIn">
+                            <img src="./assets/icons/linkedin.svg" alt="LinkedIn">
+                        </a>
+                        <a href="https://github.com/JE4NVRG" class="footer__social-link" aria-label="GitHub JE4NVRG" target="_blank" rel="noopener">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="footer__contact">
+                        <a href="mailto:jean@je4ndev.com" class="footer__email">jean@je4ndev.com</a>
+                    </div>
+                </div>
+                
+                <div class="footer__links">
+                    <div class="footer__column">
+                        <h3 class="footer__title">Produto</h3>
+                        <ul class="footer__list">
+                            <li><a href="#" class="footer__link">Funcionalidades</a></li>
+                            <li><a href="#" class="footer__link">Integrações</a></li>
+                            <li><a href="#" class="footer__link">API</a></li>
+                            <li><a href="#" class="footer__link">Segurança</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer__column">
+                        <h3 class="footer__title">Empresa</h3>
+                        <ul class="footer__list">
+                            <li><a href="#" class="footer__link">Sobre</a></li>
+                            <li><a href="#" class="footer__link">Blog</a></li>
+                            <li><a href="#" class="footer__link">Carreiras</a></li>
+                            <li><a href="#" class="footer__link">Imprensa</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer__column">
+                        <h3 class="footer__title">Suporte</h3>
+                        <ul class="footer__list">
+                            <li><a href="#" class="footer__link">Central de Ajuda</a></li>
+                            <li><a href="#" class="footer__link">Documentação</a></li>
+                            <li><a href="#" class="footer__link">Status</a></li>
+                            <li><a href="#" class="footer__link">Contato</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer__column">
+                        <h3 class="footer__title">Legal</h3>
+                        <ul class="footer__list">
+                            <li><a href="#" class="footer__link">Privacidade</a></li>
+                            <li><a href="#" class="footer__link">Termos</a></li>
+                            <li><a href="#" class="footer__link">Cookies</a></li>
+                            <li><a href="#" class="footer__link">LGPD</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="footer__copyright">
+                    &copy; <span id="current-year">2024</span> FlowSync Pro &middot; Criado por <a href="https://github.com/JE4NVRG" target="_blank" rel="noopener" class="footer__creator">JE4NVRG</a>
+                </p>
+                <div class="footer__badges">
+                    <img src="./assets/icons/badge-soc2.svg" alt="SOC 2 Certified" class="footer__badge" loading="lazy">
+                    <img src="./assets/icons/badge-gdpr.svg" alt="GDPR Compliant" class="footer__badge" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</body>
+</html>

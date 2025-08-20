@@ -1,0 +1,20 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="collaborationGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#10b981;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Person 1 -->
+  <circle cx="9" cy="7" r="4" stroke="url(#collaborationGradient)" stroke-width="2" fill="none"/>
+  <path d="M3 21V19C3 16.7909 4.79086 15 7 15H11C13.2091 15 15 16.7909 15 19V21" stroke="url(#collaborationGradient)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  
+  <!-- Person 2 -->
+  <circle cx="16" cy="7" r="3" stroke="url(#collaborationGradient)" stroke-width="2" fill="none" opacity="0.7"/>
+  <path d="M22 21V19C22 17.1362 20.7252 15.5701 19 15.126" stroke="url(#collaborationGradient)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.7"/>
+  
+  <!-- Connection Lines -->
+  <path d="M12 10L14 8" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" opacity="0.8"/>
+  <path d="M10 12L13 15" stroke="#6366f1" stroke-width="1.5" stroke-linecap="round" opacity="0.8"/>
+</svg>

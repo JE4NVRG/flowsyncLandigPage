@@ -1,0 +1,21 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="supportGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#10b981;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Headset -->
+  <path d="M12 2C8.13 2 5 5.13 5 9V15C5 16.1 5.9 17 7 17H8V11H6V9C6 5.69 8.69 3 12 3S18 5.69 18 9V11H16V17H17C18.1 17 19 16.1 19 15V9C19 5.13 15.87 2 12 2Z" fill="url(#supportGradient)"/>
+  
+  <!-- Microphone -->
+  <rect x="10" y="18" width="4" height="3" rx="2" fill="url(#supportGradient)"/>
+  <path d="M12 22V21" stroke="url(#supportGradient)" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Support indicator -->
+  <circle cx="18" cy="6" r="3" fill="#10b981">
+    <animate attributeName="opacity" values="1;0.5;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <path d="M17 6L18 7L20 5" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
